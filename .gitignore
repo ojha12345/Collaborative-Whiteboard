@@ -1,0 +1,12 @@
+# Hosting/platform config
+.vercel/
+.netlify/
+netlify.toml
+vercel.json
+# Build outputs
+dist/
+build/
+frontend/dist/
+frontend/build/
+backend/dist/
+backend/build/

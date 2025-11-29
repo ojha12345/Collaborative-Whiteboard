@@ -1,0 +1,92 @@
+/* Modern Room Page - Matching Whiteboard Style & Palette */
+
+body, #root {
+  min-height: 100vh;
+  background: #f5efe7;
+}
+
+/* Paper/Card */
+.MuiPaper-root {
+  background: #fff !important;
+  border-radius: 2.5rem !important;
+  box-shadow: 0 8px 40px rgba(33,53,85,0.12), 0 1.5px 6px rgba(62,88,121,0.09) !important;
+}
+
+/* Title Gradient */
+.join-room-title {
+  background: linear-gradient(90deg, #213555 50%, #3E5879 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  font-weight: 900;
+  letter-spacing: 1px;
+}
+
+/* Text Fields */
+.MuiTextField-root {
+  background: #f5efe7;
+  border-radius: 14px;
+}
+.MuiOutlinedInput-root {
+  background: #f5efe7;
+  border-radius: 14px;
+}
+.MuiInputLabel-root {
+  color: #3E5879 !important;
+  font-weight: 600;
+}
+
+/* Buttons */
+.MuiButton-contained {
+  background: linear-gradient(90deg, #3E5879 0%, #d8c4b6 100%) !important;
+  color: #fff !important;
+  border-radius: 1.5rem !important;
+  font-weight: 700 !important;
+  box-shadow: 0 3px 12px #3E587944 !important;
+  text-transform: none !important;
+  font-size: 1rem !important;
+  letter-spacing: 0.5px !important;
+  padding: 0.7em 0 !important;
+  transition: all 0.2s cubic-bezier(0.4,0,0.2,1) !important;
+}
+.MuiButton-contained:hover, .MuiButton-contained:focus {
+  background: linear-gradient(90deg, #213555 0%, #3E5879 100%) !important;
+  color: #d8c4b6 !important;
+  box-shadow: 0 6px 20px #3E587955 !important;
+}
+
+.MuiButton-outlined {
+  border: 2px solid #3E5879 !important;
+  color: #3E5879 !important;
+  border-radius: 1.5rem !important;
+  font-weight: 700 !important;
+  background: #f5efe7 !important;
+  box-shadow: 0 2px 6px #21355515 !important;
+  text-transform: none !important;
+  font-size: 1rem !important;
+  letter-spacing: 0.5px !important;
+  padding: 0.7em 0 !important;
+  transition: all 0.2s cubic-bezier(0.4,0,0.2,1) !important;
+}
+.MuiButton-outlined:hover, .MuiButton-outlined:focus {
+  background: linear-gradient(90deg, #d8c4b6 0%, #3E5879 100%) !important;
+  color: #fff !important;
+  border-color: #3E5879 !important;
+  box-shadow: 0 6px 16px #3E587955 !important;
+}
+
+/* Icon */
+.MuiSvgIcon-root {
+  font-size: 2rem !important;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .MuiPaper-root {
+    border-radius: 1.3rem !important;
+    min-width: 97vw !important;
+    max-width: 97vw !important;
+    padding: 1.5rem !important;
+  }
+}
